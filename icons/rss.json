@@ -1,0 +1,14 @@
+{
+  "name": "rss",
+  "pascalName": "Rss",
+  "zhName": "驿 · 传讯涟漪",
+  "category": "communication",
+  "keywords": ["rss", "feed", "atom", "subscribe", "syndication", "订阅", "聚合", "传讯"],
+  "intent": "subscribe to RSS or Atom feed",
+  "washGradient": {
+    "type": "radial",
+    "cx": "20%",
+    "cy": "82%",
+    "r": "78%"
+  }
+}

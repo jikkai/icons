@@ -1,0 +1,15 @@
+{
+  "name": "triangle-alert",
+  "pascalName": "TriangleAlert",
+  "zhName": "诫 · 三角警钟",
+  "category": "status",
+  "keywords": ["warning", "alert", "caution", "triangle", "danger", "警告", "注意", "风险"],
+  "intent": "display a cautionary warning or risk notice",
+  "washGradient": {
+    "type": "linear",
+    "x1": "50%",
+    "y1": "100%",
+    "x2": "50%",
+    "y2": "15%"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "check",
+  "pascalName": "Check",
+  "zhName": "勾 · 提笔收锋",
+  "category": "action",
+  "keywords": ["check", "ok", "done", "tick", "selected", "勾选", "完成", "选中"],
+  "intent": "confirm selection or completed state",
+  "washGradient": {
+    "type": "linear",
+    "x1": "15%",
+    "y1": "82%",
+    "x2": "90%",
+    "y2": "18%"
+  }
+}

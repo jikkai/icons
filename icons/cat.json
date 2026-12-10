@@ -1,0 +1,14 @@
+{
+  "name": "cat",
+  "pascalName": "Cat",
+  "zhName": "猫 · 墨狸闲趣",
+  "category": "communication",
+  "keywords": ["cat", "pet", "kitty", "mascot", "cute", "猫", "猫咪", "萌宠"],
+  "intent": "represent pet, cat mascot, or personal life gallery",
+  "washGradient": {
+    "type": "radial",
+    "cx": "50%",
+    "cy": "62%",
+    "r": "65%"
+  }
+}

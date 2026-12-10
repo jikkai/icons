@@ -1,0 +1,15 @@
+{
+  "name": "newspaper",
+  "pascalName": "Newspaper",
+  "zhName": "报 · 邸报新刊",
+  "category": "document",
+  "keywords": ["newspaper", "blog", "posts", "news", "articles", "journal", "博客", "文章", "专栏"],
+  "intent": "browse blog posts, news feed, or journal articles",
+  "washGradient": {
+    "type": "linear",
+    "x1": "15%",
+    "y1": "95%",
+    "x2": "85%",
+    "y2": "12%"
+  }
+}

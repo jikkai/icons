@@ -1,0 +1,15 @@
+{
+  "name": "square-terminal",
+  "pascalName": "SquareTerminal",
+  "zhName": "墨砚 · 缺角方池",
+  "category": "development",
+  "keywords": ["terminal", "console", "cli", "shell", "command", "code", "终端", "命令行", "墨砚"],
+  "intent": "open command-line terminal or run CLI command",
+  "washGradient": {
+    "type": "linear",
+    "x1": "12%",
+    "y1": "92%",
+    "x2": "88%",
+    "y2": "10%"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "music",
+  "pascalName": "Music",
+  "zhName": "乐 · 丝竹清音",
+  "category": "communication",
+  "keywords": ["music", "audio", "song", "melody", "live", "playlist", "音乐", "乐曲", "音符"],
+  "intent": "represent music, audio tracks, or live performances",
+  "washGradient": {
+    "type": "linear",
+    "x1": "15%",
+    "y1": "90%",
+    "x2": "85%",
+    "y2": "12%"
+  }
+}

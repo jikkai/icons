@@ -1,0 +1,15 @@
+{
+  "name": "terminal",
+  "pascalName": "Terminal",
+  "zhName": "令 · 素行指令",
+  "category": "development",
+  "keywords": ["terminal", "cli", "command", "prompt", "shell", "命令行", "指令", "终端"],
+  "intent": "run command-line prompt or open developer CLI",
+  "washGradient": {
+    "type": "linear",
+    "x1": "12%",
+    "y1": "90%",
+    "x2": "88%",
+    "y2": "12%"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "circle-check",
+  "pascalName": "CircleCheck",
+  "zhName": "圆印 · 圆满达成",
+  "category": "status",
+  "keywords": ["success", "check", "circle", "verified", "toast", "成功", "完成", "圆印"],
+  "intent": "indicate successful completion or verified status",
+  "washGradient": {
+    "type": "radial",
+    "cx": "34%",
+    "cy": "68%",
+    "r": "70%"
+  }
+}

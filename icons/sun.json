@@ -1,0 +1,14 @@
+{
+  "name": "sun",
+  "pascalName": "Sun",
+  "zhName": "阳 · 日轮光晕",
+  "category": "layout",
+  "keywords": ["sun", "light", "theme", "day", "bright", "亮色", "日间", "太阳", "主题"],
+  "intent": "switch to light theme or indicate daylight",
+  "washGradient": {
+    "type": "radial",
+    "cx": "50%",
+    "cy": "50%",
+    "r": "65%"
+  }
+}

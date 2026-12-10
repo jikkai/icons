@@ -1,0 +1,14 @@
+{
+  "name": "languages",
+  "pascalName": "Languages",
+  "zhName": "译 · 墨韵通译",
+  "category": "action",
+  "keywords": ["language", "locale", "i18n", "translate", "bilingual", "语言", "翻译", "多语言"],
+  "intent": "switch interface language or translate content",
+  "washGradient": {
+    "type": "radial",
+    "cx": "38%",
+    "cy": "38%",
+    "r": "70%"
+  }
+}

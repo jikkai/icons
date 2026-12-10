@@ -1,0 +1,14 @@
+{
+  "name": "search",
+  "pascalName": "Search",
+  "zhName": "寻 · 气口月镜",
+  "category": "action",
+  "keywords": ["search", "find", "lookup", "query", "magnifier", "搜索", "查找", "寻"],
+  "intent": "search or query content",
+  "washGradient": {
+    "type": "radial",
+    "cx": "30%",
+    "cy": "70%",
+    "r": "74%"
+  }
+}

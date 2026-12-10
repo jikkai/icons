@@ -1,0 +1,14 @@
+{
+  "name": "plus",
+  "pascalName": "Plus",
+  "zhName": "添 · 十字留气",
+  "category": "action",
+  "keywords": ["plus", "add", "create", "new", "insert", "新增", "添加", "加号"],
+  "intent": "add or create a new item",
+  "washGradient": {
+    "type": "radial",
+    "cx": "50%",
+    "cy": "50%",
+    "r": "62%"
+  }
+}

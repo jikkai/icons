@@ -1,0 +1,15 @@
+{
+  "name": "list",
+  "pascalName": "List",
+  "zhName": "目 · 纲目条陈",
+  "category": "layout",
+  "keywords": ["list", "toc", "outline", "items", "index", "列表", "目录", "大纲"],
+  "intent": "display table of contents or list view",
+  "washGradient": {
+    "type": "linear",
+    "x1": "10%",
+    "y1": "90%",
+    "x2": "90%",
+    "y2": "10%"
+  }
+}

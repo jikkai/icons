@@ -1,0 +1,15 @@
+{
+  "name": "map",
+  "pascalName": "Map",
+  "zhName": "舆 · 折叠舆图",
+  "category": "navigation",
+  "keywords": ["map", "travel", "places", "atlas", "geography", "地图", "足迹", "旅途"],
+  "intent": "explore geographic map or travel footprints",
+  "washGradient": {
+    "type": "linear",
+    "x1": "12%",
+    "y1": "90%",
+    "x2": "88%",
+    "y2": "12%"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "user",
+  "pascalName": "User",
+  "zhName": "客 · 素影人物",
+  "category": "navigation",
+  "keywords": ["user", "about", "profile", "author", "account", "person", "关于", "作者", "用户"],
+  "intent": "view author profile or about page",
+  "washGradient": {
+    "type": "linear",
+    "x1": "50%",
+    "y1": "100%",
+    "x2": "50%",
+    "y2": "10%"
+  }
+}

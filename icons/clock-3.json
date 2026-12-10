@@ -1,0 +1,14 @@
+{
+  "name": "clock-3",
+  "pascalName": "Clock3",
+  "zhName": "时 · 辰光刻漏",
+  "category": "status",
+  "keywords": ["clock", "time", "duration", "reading-time", "watch", "时间", "时长", "阅读时间"],
+  "intent": "display time, duration, or reading estimate",
+  "washGradient": {
+    "type": "radial",
+    "cx": "34%",
+    "cy": "68%",
+    "r": "70%"
+  }
+}

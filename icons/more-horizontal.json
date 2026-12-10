@@ -1,0 +1,15 @@
+{
+  "name": "more-horizontal",
+  "pascalName": "MoreHorizontal",
+  "zhName": "略 · 三印连珠",
+  "category": "navigation",
+  "keywords": ["more", "ellipsis", "dots", "pagination", "overflow", "更多", "省略", "分页"],
+  "intent": "reveal additional options or omitted pagination pages",
+  "washGradient": {
+    "type": "linear",
+    "x1": "10%",
+    "y1": "50%",
+    "x2": "90%",
+    "y2": "50%"
+  }
+}

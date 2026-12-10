@@ -1,0 +1,11 @@
+# Design System
+
+`@amamo/icons` follows the **Modern Digital Shuimo (数智新水墨)** specification:
+
+1. **Iron-Wire Monoline**: Uniform stroke width (`1.75px` default, `1.5–2.25px` adjustable) with `round` caps and joins for sharp rendering down to `16px`.
+2. **Calibrated Qi-Gap**: Each icon carries one intentional breathing gap (`3.6px–4.0px` center-to-center; `1.8px–2.2px` visual white space) placed along natural flow.
+3. **20×20 Optical Bounds**: Drawn on `viewBox="0 0 24 24"` with strict `18×18` square, `20×17` horizontal, and `r=8` circular optical parity centered at `(12, 12)`.
+4. **Two Native Variants**:
+   - `outline` — Crisp monoline iron-wire with Qi-gap.
+   - `ink` — Directional/radial `currentColor` ink-wash gradient (`34% → 14% → 0%` in light mode, `46% → 18% → 0%` in dark mode).
+5. **Explicit Cinnabar Accent**: Monochrome `currentColor` by default; pass `accent` explicitly to activate `--icon-accent` (`#C83226` light / `#EE5346` dark).

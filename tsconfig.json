@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "declaration": true,
+    "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "noEmitOnError": true,
+    "noUncheckedIndexedAccess": true,
+    "paths": {
+      "@amamo/icons": ["./src/react/index.ts"],
+      "@amamo/icons/core": ["./src/core/index.ts"],
+      "@amamo/icons/react": ["./src/react/index.ts"]
+    },
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "ES2024",
+    "verbatimModuleSyntax": true
+  },
+  "include": [
+    "src",
+    "scripts",
+    "tests",
+    "docs",
+    "doctrine.config.ts",
+    "tsdown.config.ts",
+    "vitest.config.ts"
+  ],
+  "exclude": ["dist", "docs-dist", "node_modules"]
+}

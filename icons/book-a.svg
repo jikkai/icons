@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <path data-slot="wash" d="M6.75 3.5 H19 V16.25 H6.75 Q4.5 16.25 4.5 18.5 V5.75 Q4.5 3.5 6.75 3.5 Z" fill="currentColor" />
+  <path data-slot="bone" d="M19 16.25 V3.5 H6.75 Q4.5 3.5 4.5 5.75 V18.5 A2.25 2.25 0 0 0 6.75 20.75 H18.5" stroke="currentColor" />
+  <path data-slot="bone" d="M4.5 18.5 A2.25 2.25 0 0 1 6.75 16.25 H15.25" stroke="currentColor" />
+  <path data-slot="accent" d="M8.75 12.75 L11.75 6.75 L14.75 12.75 M10 10.5 H13.5" stroke="currentColor" />
+</svg>

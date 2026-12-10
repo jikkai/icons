@@ -1,0 +1,8 @@
+node_modules/
+dist/
+docs-dist/
+src/generated/
+.amamo-mdx/
+.doctrine/
+*.tsbuildinfo
+.DS_Store

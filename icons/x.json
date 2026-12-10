@@ -1,0 +1,14 @@
+{
+  "name": "x",
+  "pascalName": "X",
+  "zhName": "拂 · 交叉留白",
+  "category": "action",
+  "keywords": ["close", "cancel", "dismiss", "remove", "clear", "x", "关闭", "取消", "清除"],
+  "intent": "close dialog or dismiss element",
+  "washGradient": {
+    "type": "radial",
+    "cx": "50%",
+    "cy": "50%",
+    "r": "62%"
+  }
+}

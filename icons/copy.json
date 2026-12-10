@@ -1,0 +1,15 @@
+{
+  "name": "copy",
+  "pascalName": "Copy",
+  "zhName": "摹拓 · 叠页留气",
+  "category": "action",
+  "keywords": ["copy", "clipboard", "duplicate", "clone", "复制", "拷贝", "摹拓"],
+  "intent": "copy content to clipboard or duplicate item",
+  "washGradient": {
+    "type": "linear",
+    "x1": "10%",
+    "y1": "92%",
+    "x2": "90%",
+    "y2": "10%"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "laptop",
+  "pascalName": "Laptop",
+  "zhName": "案 · 便携书案",
+  "category": "layout",
+  "keywords": ["laptop", "system", "device", "theme", "computer", "电脑", "系统主题", "设备"],
+  "intent": "select system default theme or represent laptop device",
+  "washGradient": {
+    "type": "linear",
+    "x1": "15%",
+    "y1": "95%",
+    "x2": "85%",
+    "y2": "15%"
+  }
+}

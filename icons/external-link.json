@@ -1,0 +1,15 @@
+{
+  "name": "external-link",
+  "pascalName": "ExternalLink",
+  "zhName": "跃 · 破框出界",
+  "category": "navigation",
+  "keywords": ["external", "link", "open", "new-tab", "outbound", "外链", "跳转", "打开"],
+  "intent": "open link in a new tab or external destination",
+  "washGradient": {
+    "type": "linear",
+    "x1": "12%",
+    "y1": "90%",
+    "x2": "88%",
+    "y2": "12%"
+  }
+}

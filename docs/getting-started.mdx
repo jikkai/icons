@@ -1,0 +1,37 @@
+# Getting Started
+
+## Installation
+
+```sh
+pnpm add @amamo/icons
+```
+
+## Basic Usage (React 19+)
+
+```tsx
+import { Search, Sparkles, CheckSeal } from '@amamo/icons'
+// Optional CSS tokens & ink micro-interaction presets
+import '@amamo/icons/css'
+
+export function Toolbar() {
+  return (
+    <div className="flex items-center gap-3">
+      <Search size={16} />
+      <Sparkles variant="ink" size={20} motion="ink-bloom" />
+      <CheckSeal variant="ink" accent label="Verified" />
+    </div>
+  )
+}
+```
+
+## Per-Icon Subpath Imports
+
+Every icon is also published as an individual ESM module with zero barrel overhead:
+
+```tsx
+import { Bell } from '@amamo/icons/icons/bell'
+```
+
+## Framework-Agnostic Core
+
+`@amamo/icons/core` has zero React dependencies and exposes `defineIcon`, `resolveIconState`, `resolveIconA11y`, and `iconDefinitions` so future adapters (Vue, Svelte, Web Components) share identical geometry and semantics.

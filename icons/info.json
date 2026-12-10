@@ -1,0 +1,14 @@
+{
+  "name": "info",
+  "pascalName": "Info",
+  "zhName": "询 · 虚室明示",
+  "category": "status",
+  "keywords": ["info", "information", "details", "help", "notice", "信息", "说明", "详情"],
+  "intent": "provide contextual information or details",
+  "washGradient": {
+    "type": "radial",
+    "cx": "34%",
+    "cy": "68%",
+    "r": "70%"
+  }
+}

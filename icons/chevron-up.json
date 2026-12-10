@@ -1,0 +1,15 @@
+{
+  "name": "chevron-up",
+  "pascalName": "ChevronUp",
+  "zhName": "上折 · 轻锋昂扬",
+  "category": "navigation",
+  "keywords": ["chevron", "up", "collapse", "sort", "top", "收起", "上折", "升序"],
+  "intent": "collapse section or sort ascending",
+  "washGradient": {
+    "type": "linear",
+    "x1": "50%",
+    "y1": "85%",
+    "x2": "50%",
+    "y2": "5%"
+  }
+}

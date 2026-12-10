@@ -1,0 +1,25 @@
+{
+  "name": "bar-chart-3",
+  "pascalName": "BarChart3",
+  "zhName": "析 · 柱图度量",
+  "category": "layout",
+  "keywords": [
+    "stats",
+    "statistics",
+    "analytics",
+    "chart",
+    "bar",
+    "metrics",
+    "统计",
+    "数据",
+    "图表"
+  ],
+  "intent": "view site statistics, analytics, or chart metrics",
+  "washGradient": {
+    "type": "linear",
+    "x1": "15%",
+    "y1": "95%",
+    "x2": "85%",
+    "y2": "12%"
+  }
+}

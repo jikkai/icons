@@ -1,0 +1,9 @@
+# Agent Skill
+
+借鉴 Vercel UI SDK (`vercel-labs/ui`) 的 Agent-First 理念，`@amamo/icons` 随包内置标准化的 `skills/icons/SKILL.md` 及由编译管线自动同步的 `skills/icons/references/catalog.md`。
+
+## 为 AI Coding Agent 提供什么
+
+- **零图标名幻觉**：每次 `pnpm run generate` 自动刷新 `catalog.md`，包含全部精选图标的组件名、子路径、意图描述与中英文检索词。
+- **运行时语义快照友好**：传入 `label` 时自动输出 `role="img"`、`aria-label` 与 `data-icon-intent`，方便无障碍读屏及浏览器端 Agent 直接理解图标含义。
+- **标准化图标创作协议**：明确定义 `data-slot="bone | wash | accent"` 图层协议，并由 `pnpm run check:svg` 在构建与 CI 期自动校验。

@@ -1,0 +1,15 @@
+{
+  "name": "arrow-up-right",
+  "pascalName": "ArrowUpRight",
+  "zhName": "腾 · 斜锋跃升",
+  "category": "navigation",
+  "keywords": ["arrow", "up-right", "external", "visit", "diagonal", "斜箭头", "前往", "外链"],
+  "intent": "visit external resource or linked card",
+  "washGradient": {
+    "type": "linear",
+    "x1": "15%",
+    "y1": "85%",
+    "x2": "88%",
+    "y2": "12%"
+  }
+}

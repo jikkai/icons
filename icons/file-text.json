@@ -1,0 +1,15 @@
+{
+  "name": "file-text",
+  "pascalName": "FileText",
+  "zhName": "笺 · 宣纸尺牍",
+  "category": "document",
+  "keywords": ["file", "document", "page", "article", "markdown", "note", "文件", "文章", "尺牍"],
+  "intent": "represent a text document or article page",
+  "washGradient": {
+    "type": "linear",
+    "x1": "15%",
+    "y1": "95%",
+    "x2": "85%",
+    "y2": "12%"
+  }
+}

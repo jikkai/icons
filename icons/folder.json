@@ -1,0 +1,15 @@
+{
+  "name": "folder",
+  "pascalName": "Folder",
+  "zhName": "函套 · 折肩留白",
+  "category": "document",
+  "keywords": ["folder", "directory", "archive", "folio", "文件夹", "目录", "函套"],
+  "intent": "represent a directory or collection of files",
+  "washGradient": {
+    "type": "linear",
+    "x1": "20%",
+    "y1": "100%",
+    "x2": "78%",
+    "y2": "15%"
+  }
+}

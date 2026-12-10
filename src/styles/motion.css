@@ -1,0 +1,66 @@
+/* @amamo/icons optional water-ink design tokens and micro-interaction presets */
+
+[data-amamo-icon] {
+  --icon-accent: #c83226;
+  --icon-wash-start: 0.34;
+  --icon-wash-mid: 0.14;
+  --icon-wash-end: 0;
+  display: inline-block;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+.dark [data-amamo-icon],
+[data-theme='dark'] [data-amamo-icon] {
+  --icon-accent: #ee5346;
+  --icon-wash-start: 0.46;
+  --icon-wash-mid: 0.18;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.light):not([data-theme='light']) [data-amamo-icon] {
+    --icon-accent: #ee5346;
+    --icon-wash-start: 0.46;
+    --icon-wash-mid: 0.18;
+  }
+}
+
+@keyframes amamo-ink-bloom {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes amamo-ink-draw {
+  from {
+    stroke-dasharray: 80;
+    stroke-dashoffset: 80;
+  }
+  to {
+    stroke-dasharray: 80;
+    stroke-dashoffset: 0;
+  }
+}
+
+[data-amamo-icon][data-motion='ink-bloom'] [data-slot='wash'] {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: amamo-ink-bloom 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+[data-amamo-icon][data-motion='ink-draw'] [data-slot='bone'],
+[data-amamo-icon][data-motion='ink-draw'] [data-slot='accent'] {
+  animation: amamo-ink-draw 340ms cubic-bezier(0.25, 0.9, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-amamo-icon][data-motion],
+  [data-amamo-icon][data-motion] [data-slot] {
+    animation: none !important;
+  }
+}

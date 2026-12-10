@@ -1,0 +1,14 @@
+{
+  "name": "code",
+  "pascalName": "Code",
+  "zhName": "码 · 括符双翼",
+  "category": "development",
+  "keywords": ["code", "source", "developer", "markup", "brackets", "代码", "源码", "开发"],
+  "intent": "view source code or developer snippet",
+  "washGradient": {
+    "type": "radial",
+    "cx": "50%",
+    "cy": "50%",
+    "r": "65%"
+  }
+}

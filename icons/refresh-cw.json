@@ -1,0 +1,14 @@
+{
+  "name": "refresh-cw",
+  "pascalName": "RefreshCw",
+  "zhName": "焕 · 周而复始",
+  "category": "action",
+  "keywords": ["refresh", "reload", "retry", "sync", "reset", "刷新", "重试", "同步"],
+  "intent": "reload content or retry failed operation",
+  "washGradient": {
+    "type": "radial",
+    "cx": "34%",
+    "cy": "66%",
+    "r": "68%"
+  }
+}

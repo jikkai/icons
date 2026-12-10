@@ -1,0 +1,15 @@
+{
+  "name": "drum",
+  "pascalName": "Drum",
+  "zhName": "鼓 · 鸣鼓铿锵",
+  "category": "communication",
+  "keywords": ["drum", "percussion", "rhythm", "band", "live", "music", "鼓", "打击乐", "节拍"],
+  "intent": "represent drum, percussion, or concert setlist",
+  "washGradient": {
+    "type": "linear",
+    "x1": "50%",
+    "y1": "100%",
+    "x2": "50%",
+    "y2": "20%"
+  }
+}

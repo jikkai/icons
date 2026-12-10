@@ -1,0 +1,15 @@
+{
+  "name": "map-pin",
+  "pascalName": "MapPin",
+  "zhName": "标 · 寻幽定址",
+  "category": "navigation",
+  "keywords": ["location", "pin", "venue", "place", "address", "地点", "坐标", "场馆"],
+  "intent": "indicate physical location or event venue",
+  "washGradient": {
+    "type": "linear",
+    "x1": "50%",
+    "y1": "100%",
+    "x2": "50%",
+    "y2": "12%"
+  }
+}

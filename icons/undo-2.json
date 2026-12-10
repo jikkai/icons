@@ -1,0 +1,15 @@
+{
+  "name": "undo-2",
+  "pascalName": "Undo2",
+  "zhName": "溯 · 回笔复原",
+  "category": "action",
+  "keywords": ["undo", "back", "return", "footnote", "revert", "撤销", "返回", "脚注"],
+  "intent": "undo action or jump back from footnote",
+  "washGradient": {
+    "type": "linear",
+    "x1": "85%",
+    "y1": "85%",
+    "x2": "15%",
+    "y2": "15%"
+  }
+}

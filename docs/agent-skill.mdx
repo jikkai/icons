@@ -1,0 +1,9 @@
+# Agent Skill
+
+Inspired by Vercel UI SDK (`vercel-labs/ui`), `@amamo/icons` ships a first-class AI coding agent skill inside `skills/icons/SKILL.md` together with an auto-generated catalog at `skills/icons/references/catalog.md`.
+
+## What the Skill Gives Coding Agents
+
+- **Zero Hallucinated Icon Names**: Agents read `references/catalog.md` (auto-synced on every `pnpm run generate`) to resolve exact component names, subpath imports, intents, and Chinese/English keywords.
+- **Semantic Runtime Attributes**: Passing `label` automatically switches decorative `aria-hidden="true"` icons into `role="img"` + `aria-label` + `data-icon-intent` nodes readable by browser agents and accessibility trees.
+- **Consistent Icon Authoring**: Documents the exact SVG slot protocol (`data-slot="bone | wash | accent"`) enforced by `pnpm run check:svg`.

@@ -1,0 +1,15 @@
+{
+  "name": "book-a",
+  "pascalName": "BookA",
+  "zhName": "辞 · 词典字卷",
+  "category": "document",
+  "keywords": ["book", "dictionary", "glossary", "language", "lexicon", "词典", "字卷", "词汇"],
+  "intent": "represent glossary, dictionary, or language study",
+  "washGradient": {
+    "type": "linear",
+    "x1": "15%",
+    "y1": "95%",
+    "x2": "85%",
+    "y2": "12%"
+  }
+}

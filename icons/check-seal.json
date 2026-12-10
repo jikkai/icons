@@ -1,0 +1,15 @@
+{
+  "name": "check-seal",
+  "pascalName": "CheckSeal",
+  "zhName": "落印 · 气口勾画",
+  "category": "status",
+  "keywords": ["check", "confirm", "done", "success", "seal", "stamp", "确认", "完成", "落印"],
+  "intent": "confirm completion or verified status",
+  "washGradient": {
+    "type": "linear",
+    "x1": "10%",
+    "y1": "92%",
+    "x2": "88%",
+    "y2": "12%"
+  }
+}

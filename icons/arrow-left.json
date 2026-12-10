@@ -1,0 +1,15 @@
+{
+  "name": "arrow-left",
+  "pascalName": "ArrowLeft",
+  "zhName": "返 · 归锋向左",
+  "category": "navigation",
+  "keywords": ["arrow", "left", "back", "previous", "return", "返回", "向左", "上一页"],
+  "intent": "navigate backward or return to previous page",
+  "washGradient": {
+    "type": "linear",
+    "x1": "90%",
+    "y1": "50%",
+    "x2": "5%",
+    "y2": "50%"
+  }
+}

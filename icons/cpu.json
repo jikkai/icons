@@ -1,0 +1,14 @@
+{
+  "name": "cpu",
+  "pascalName": "Cpu",
+  "zhName": "芯 · 算力方寸",
+  "category": "development",
+  "keywords": ["cpu", "chip", "hardware", "processor", "tech", "ai", "芯片", "硬件", "算力"],
+  "intent": "represent hardware, compute, or technology stack",
+  "washGradient": {
+    "type": "radial",
+    "cx": "50%",
+    "cy": "50%",
+    "r": "65%"
+  }
+}

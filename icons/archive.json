@@ -1,0 +1,15 @@
+{
+  "name": "archive",
+  "pascalName": "Archive",
+  "zhName": "藏 · 归档书匣",
+  "category": "document",
+  "keywords": ["archive", "box", "storage", "posts", "history", "归档", "收藏", "书匣"],
+  "intent": "access archived posts or stored records",
+  "washGradient": {
+    "type": "linear",
+    "x1": "50%",
+    "y1": "100%",
+    "x2": "50%",
+    "y2": "15%"
+  }
+}

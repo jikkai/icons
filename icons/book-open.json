@@ -1,0 +1,15 @@
+{
+  "name": "book-open",
+  "pascalName": "BookOpen",
+  "zhName": "典 · 线装展卷",
+  "category": "document",
+  "keywords": ["book", "docs", "documentation", "guide", "read", "文档", "指南", "典籍"],
+  "intent": "open documentation or reading guide",
+  "washGradient": {
+    "type": "linear",
+    "x1": "15%",
+    "y1": "95%",
+    "x2": "85%",
+    "y2": "10%"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "send",
+  "pascalName": "Send",
+  "zhName": "飞鸿 · 尾羽断笔",
+  "category": "communication",
+  "keywords": ["send", "submit", "message", "paper-plane", "dispatch", "发送", "提交", "飞鸿"],
+  "intent": "send message or submit prompt",
+  "washGradient": {
+    "type": "linear",
+    "x1": "20%",
+    "y1": "78%",
+    "x2": "88%",
+    "y2": "15%"
+  }
+}

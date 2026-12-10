@@ -1,0 +1,14 @@
+{
+  "name": "alert-circle",
+  "pascalName": "AlertCircle",
+  "zhName": "警 · 悬铃示警",
+  "category": "status",
+  "keywords": ["alert", "warning", "error", "attention", "exclamation", "警告", "提示", "异常"],
+  "intent": "highlight warning, error, or critical alert",
+  "washGradient": {
+    "type": "radial",
+    "cx": "35%",
+    "cy": "68%",
+    "r": "70%"
+  }
+}

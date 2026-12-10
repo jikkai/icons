@@ -1,0 +1,25 @@
+{
+  "name": "calendar-days",
+  "pascalName": "CalendarDays",
+  "zhName": "历 · 岁时日历",
+  "category": "document",
+  "keywords": [
+    "calendar",
+    "date",
+    "schedule",
+    "days",
+    "event",
+    "published",
+    "日历",
+    "日期",
+    "日程"
+  ],
+  "intent": "display publication date or schedule calendar",
+  "washGradient": {
+    "type": "linear",
+    "x1": "15%",
+    "y1": "95%",
+    "x2": "85%",
+    "y2": "15%"
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <path data-slot="wash" d="M7.75 16.25 H20 V18.75 H7.75 Z" fill="currentColor" />
+  <path data-slot="bone" d="M8.25 6.5 H20 M8.25 12 H16 M8.25 17.5 H20" stroke="currentColor" />
+  <circle data-slot="accent" data-paint="fill" cx="4.25" cy="6.5" r="1.15" fill="currentColor" />
+  <circle data-slot="accent" data-paint="fill" cx="4.25" cy="12" r="1.15" fill="currentColor" />
+  <circle data-slot="accent" data-paint="fill" cx="4.25" cy="17.5" r="1.15" fill="currentColor" />
+</svg>

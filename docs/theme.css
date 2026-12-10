@@ -1,0 +1,741 @@
+@import '../src/styles/motion.css';
+
+/* Standalone Landing Page (Home) */
+
+.amamo-home {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.amamo-home-band {
+  border-bottom: 1px solid var(--border);
+}
+
+.amamo-home-hero {
+  margin: 0 auto;
+  max-width: 64rem;
+  padding: 4rem 1.25rem;
+  display: grid;
+  gap: 2.5rem;
+}
+
+@media (min-width: 64rem) {
+  .amamo-home-hero {
+    padding: 5.5rem 1.5rem;
+    grid-template-columns: minmax(0, 1.15fr) minmax(20rem, 0.85fr);
+    gap: 3.5rem;
+    align-items: center;
+  }
+}
+
+.amamo-home-eyebrow {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--muted-foreground);
+  margin: 0;
+}
+
+.amamo-home-title {
+  margin: 0.875rem 0 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.12;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--foreground);
+}
+
+.amamo-home-desc {
+  margin: 1.25rem 0 0;
+  max-width: 38rem;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--muted-foreground);
+}
+
+.amamo-home-actions {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.amamo-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 2.35rem;
+  padding: 0 1rem;
+  border-radius: 0.45rem;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: opacity 150ms ease;
+}
+
+.amamo-cta-primary:hover {
+  opacity: 0.9;
+}
+
+.amamo-cta-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 2.35rem;
+  padding: 0 0.85rem;
+  border-radius: 0.45rem;
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 150ms ease;
+}
+
+.amamo-cta-ghost:hover {
+  background: var(--accent);
+}
+
+.amamo-hero-card {
+  border-radius: 0.75rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+  padding: 1.125rem;
+}
+
+.amamo-hero-card-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-bottom: 0.875rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.amamo-hero-icons {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.5rem;
+  padding: 1rem 0 0.75rem;
+}
+
+.amamo-hero-icon-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 3.1rem;
+  border-radius: 0.45rem;
+  border: 1px solid color-mix(in oklab, var(--border) 75%, transparent);
+  color: var(--foreground);
+}
+
+.amamo-hero-caption {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.amamo-hero-install {
+  margin-top: 1rem;
+  padding-top: 0.875rem;
+  border-top: 1px solid var(--border);
+}
+
+.amamo-home-features {
+  margin: 0 auto;
+  max-width: 64rem;
+  padding: 3rem 1.25rem;
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 48rem) {
+  .amamo-home-features {
+    padding: 3.75rem 1.5rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.amamo-feature-card {
+  border-radius: 0.65rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+  padding: 1.25rem;
+}
+
+.amamo-feature-num {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.amamo-feature-title {
+  margin: 0.65rem 0 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.amamo-feature-desc {
+  margin: 0.5rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: var(--muted-foreground);
+}
+
+.amamo-home-arch {
+  margin: 0 auto;
+  max-width: 64rem;
+  padding: 3.5rem 1.25rem 4.5rem;
+  display: grid;
+  gap: 2.25rem;
+}
+
+@media (min-width: 64rem) {
+  .amamo-home-arch {
+    padding: 4.5rem 1.5rem 5.5rem;
+    grid-template-columns: minmax(0, 1fr) minmax(22rem, 0.9fr);
+    gap: 3.5rem;
+    align-items: start;
+  }
+}
+
+.amamo-home-arch-title {
+  margin: 0.65rem 0 0;
+  font-size: 1.75rem;
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--foreground);
+}
+
+.amamo-home-arch-desc {
+  margin: 0.875rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--muted-foreground);
+}
+
+.amamo-home-checklist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-radius: 0.65rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+  overflow: hidden;
+}
+
+.amamo-home-check-item {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+.amamo-home-check-item:last-child {
+  border-bottom: none;
+}
+
+.amamo-check-dash {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  color: var(--muted-foreground);
+}
+
+/* Redesigned Minimalist Icons Catalog Explorer */
+
+.amamo-explorer {
+  margin: 1.5rem 0 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.125rem;
+}
+
+.amamo-control-panel {
+  border-radius: 0.625rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+  overflow: hidden;
+}
+
+.amamo-search-row {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.65rem 0.9rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.amamo-search-icon {
+  color: var(--muted-foreground);
+  flex-shrink: 0;
+}
+
+.amamo-search-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  color: var(--foreground);
+  font-size: 0.875rem;
+  outline: none;
+}
+
+.amamo-search-input::placeholder {
+  color: var(--muted-foreground);
+}
+
+.amamo-result-count {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+  font-variant-numeric: tabular-nums;
+}
+
+.amamo-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem 0.9rem;
+  background: color-mix(in oklab, var(--muted) 35%, transparent);
+}
+
+.amamo-controls-left,
+.amamo-controls-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.amamo-segmented {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.125rem;
+  padding: 0.125rem;
+  border-radius: 0.375rem;
+  background: color-mix(in oklab, var(--muted) 80%, transparent);
+}
+
+.amamo-btn {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.65rem;
+  border-radius: 0.275rem;
+  transition:
+    background-color 140ms ease,
+    color 140ms ease,
+    box-shadow 140ms ease;
+}
+
+.amamo-btn:hover {
+  color: var(--foreground);
+}
+
+.amamo-btn[data-active='true'] {
+  background: var(--card);
+  color: var(--foreground);
+  box-shadow: 0 1px 2px color-mix(in oklab, var(--foreground) 10%, transparent);
+}
+
+.amamo-accent-btn {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: none;
+  background: transparent;
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.55rem;
+  border-radius: 0.375rem;
+  transition:
+    color 140ms ease,
+    background-color 140ms ease;
+}
+
+.amamo-accent-btn:hover {
+  background: color-mix(in oklab, var(--muted) 75%, transparent);
+  color: var(--foreground);
+}
+
+.amamo-accent-dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 0.125rem;
+  background: var(--muted-foreground);
+  opacity: 0.55;
+  transition:
+    background-color 140ms ease,
+    opacity 140ms ease;
+}
+
+.amamo-accent-btn[data-active='true'] {
+  color: #c83226;
+  background: color-mix(in oklab, #c83226 10%, transparent);
+}
+
+.amamo-accent-btn[data-active='true'] .amamo-accent-dot {
+  background: #c83226;
+  opacity: 1;
+}
+
+.dark .amamo-accent-btn[data-active='true'],
+[data-theme='dark'] .amamo-accent-btn[data-active='true'] {
+  color: #ee5346;
+  background: color-mix(in oklab, #ee5346 14%, transparent);
+}
+
+.dark .amamo-accent-btn[data-active='true'] .amamo-accent-dot,
+[data-theme='dark'] .amamo-accent-btn[data-active='true'] .amamo-accent-dot {
+  background: #ee5346;
+}
+
+.amamo-size-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.125rem;
+}
+
+.amamo-size-btn {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: var(--muted-foreground);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.45rem;
+  border-radius: 0.275rem;
+  transition:
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.amamo-size-btn:hover {
+  color: var(--foreground);
+}
+
+.amamo-size-btn[data-active='true'] {
+  background: var(--card);
+  color: var(--foreground);
+  font-weight: 600;
+  box-shadow: 0 1px 2px color-mix(in oklab, var(--foreground) 10%, transparent);
+}
+
+.amamo-divider {
+  width: 1px;
+  height: 1rem;
+  background: var(--border);
+}
+
+.amamo-slider-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.amamo-range {
+  appearance: none;
+  width: 4.5rem;
+  height: 0.2rem;
+  border-radius: 999px;
+  background: var(--border);
+  outline: none;
+  cursor: pointer;
+}
+
+.amamo-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 999px;
+  background: var(--foreground);
+  cursor: pointer;
+}
+
+.amamo-range::-moz-range-thumb {
+  width: 0.75rem;
+  height: 0.75rem;
+  border: none;
+  border-radius: 999px;
+  background: var(--foreground);
+  cursor: pointer;
+}
+
+.amamo-slider-val {
+  width: 2rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  color: var(--foreground);
+}
+
+/* Clean Single-Row Underline Category Tabs */
+
+.amamo-tabs {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  border-bottom: 1px solid var(--border);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.amamo-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.amamo-tab {
+  cursor: pointer;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.5rem 0.65rem;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  background: transparent;
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  transition:
+    color 140ms ease,
+    border-color 140ms ease;
+}
+
+.amamo-tab:hover {
+  color: var(--foreground);
+}
+
+.amamo-tab[data-active='true'] {
+  color: var(--foreground);
+  border-bottom-color: var(--foreground);
+}
+
+.amamo-tab-count {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.7rem;
+  color: var(--muted-foreground);
+  opacity: 0.75;
+}
+
+/* Compact Inspector Strip */
+
+.amamo-inspector {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.125rem;
+  padding: 0.875rem 1rem;
+  border-radius: 0.625rem;
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--muted) 30%, var(--card));
+}
+
+.amamo-inspector-previews {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.amamo-inspector-box {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  width: 3.75rem;
+  height: 3.9rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--foreground);
+  transition: border-color 140ms ease;
+}
+
+.amamo-inspector-box[data-active='true'] {
+  border-color: var(--foreground);
+}
+
+.amamo-inspector-vlabel {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.6875rem;
+  color: var(--muted-foreground);
+}
+
+.amamo-inspector-info {
+  flex: 1;
+  min-width: 15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.amamo-inspector-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.amamo-inspector-title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.amamo-inspector-sep {
+  color: var(--muted-foreground);
+  opacity: 0.5;
+}
+
+.amamo-inspector-zh {
+  font-size: 0.8125rem;
+  color: var(--muted-foreground);
+}
+
+.amamo-inspector-cat {
+  margin-inline-start: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.7rem;
+  color: var(--muted-foreground);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.amamo-inspector-intent {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--muted-foreground);
+}
+
+.amamo-inspector-snippets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.amamo-snippet-btn {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.32rem 0.6rem;
+  border-radius: 0.375rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--foreground);
+  font-size: 0.75rem;
+  transition:
+    border-color 140ms ease,
+    background-color 140ms ease;
+}
+
+.amamo-snippet-btn:hover {
+  border-color: color-mix(in oklab, var(--foreground) 35%, transparent);
+}
+
+.amamo-snippet-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.75rem;
+  color: var(--foreground);
+}
+
+.amamo-snippet-icon {
+  display: inline-flex;
+  color: var(--muted-foreground);
+}
+
+/* Icon Grid */
+
+.amamo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: 0.625rem;
+}
+
+.amamo-tile {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 1rem 0.625rem 0.85rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--foreground);
+  text-align: center;
+  transition:
+    border-color 140ms ease,
+    background-color 140ms ease;
+}
+
+.amamo-tile:hover {
+  border-color: color-mix(in oklab, var(--foreground) 35%, transparent);
+}
+
+.amamo-tile[data-selected='true'] {
+  border-color: var(--foreground);
+  background: color-mix(in oklab, var(--muted) 45%, var(--card));
+}
+
+.amamo-tile-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.25rem;
+}
+
+.amamo-tile-labels {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.amamo-tile-name {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--foreground);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.amamo-tile-zh {
+  font-size: 0.6875rem;
+  color: var(--muted-foreground);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.amamo-empty {
+  padding: 2.5rem;
+  text-align: center;
+  border-radius: 0.5rem;
+  border: 1px dashed var(--border);
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+}

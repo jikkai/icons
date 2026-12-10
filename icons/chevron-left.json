@@ -1,0 +1,15 @@
+{
+  "name": "chevron-left",
+  "pascalName": "ChevronLeft",
+  "zhName": "左折 · 轻锋回转",
+  "category": "navigation",
+  "keywords": ["chevron", "left", "previous", "back", "collapse", "左折", "上一页", "收起"],
+  "intent": "navigate to previous item or page",
+  "washGradient": {
+    "type": "linear",
+    "x1": "85%",
+    "y1": "50%",
+    "x2": "5%",
+    "y2": "50%"
+  }
+}

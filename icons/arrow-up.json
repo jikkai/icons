@@ -1,0 +1,15 @@
+{
+  "name": "arrow-up",
+  "pascalName": "ArrowUp",
+  "zhName": "升 · 直上青云",
+  "category": "navigation",
+  "keywords": ["arrow", "up", "top", "scroll-top", "ascend", "向上", "回到顶部", "置顶"],
+  "intent": "scroll to top or move upward",
+  "washGradient": {
+    "type": "linear",
+    "x1": "50%",
+    "y1": "90%",
+    "x2": "50%",
+    "y2": "5%"
+  }
+}

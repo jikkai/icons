@@ -1,0 +1,14 @@
+{
+  "name": "sparkles",
+  "pascalName": "Sparkles",
+  "zhName": "灵犀 · 气口星芒",
+  "category": "ai",
+  "keywords": ["sparkles", "ai", "magic", "assistant", "generate", "灵犀", "智能", "星芒"],
+  "intent": "invoke AI assistance or highlight intelligence",
+  "washGradient": {
+    "type": "radial",
+    "cx": "38%",
+    "cy": "62%",
+    "r": "65%"
+  }
+}

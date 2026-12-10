@@ -1,0 +1,14 @@
+{
+  "name": "guitar",
+  "pascalName": "Guitar",
+  "zhName": "琴 · 弦音逸响",
+  "category": "communication",
+  "keywords": ["guitar", "instrument", "band", "live", "music", "rock", "吉他", "乐器", "演出"],
+  "intent": "represent guitar, band performance, or live music log",
+  "washGradient": {
+    "type": "radial",
+    "cx": "35%",
+    "cy": "70%",
+    "r": "65%"
+  }
+}

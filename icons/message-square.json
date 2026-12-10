@@ -1,0 +1,15 @@
+{
+  "name": "message-square",
+  "pascalName": "MessageSquare",
+  "zhName": "笺语 · 方框留言",
+  "category": "communication",
+  "keywords": ["message", "moments", "post", "chat", "comment", "动态", "消息", "留言"],
+  "intent": "open moments feed or message thread",
+  "washGradient": {
+    "type": "linear",
+    "x1": "15%",
+    "y1": "92%",
+    "x2": "88%",
+    "y2": "12%"
+  }
+}

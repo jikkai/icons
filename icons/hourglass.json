@@ -1,0 +1,15 @@
+{
+  "name": "hourglass",
+  "pascalName": "Hourglass",
+  "zhName": "漏 · 沙漏光阴",
+  "category": "status",
+  "keywords": ["hourglass", "timer", "wait", "life", "timeline", "沙漏", "时光", "计时"],
+  "intent": "represent elapsed time, lifespan, or waiting state",
+  "washGradient": {
+    "type": "linear",
+    "x1": "50%",
+    "y1": "100%",
+    "x2": "50%",
+    "y2": "15%"
+  }
+}

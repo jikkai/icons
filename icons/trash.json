@@ -1,0 +1,15 @@
+{
+  "name": "trash",
+  "pascalName": "Trash",
+  "zhName": "涤 · 器皿清尘",
+  "category": "action",
+  "keywords": ["trash", "delete", "remove", "bin", "discard", "删除", "回收站", "清空"],
+  "intent": "delete or permanently remove item",
+  "washGradient": {
+    "type": "linear",
+    "x1": "50%",
+    "y1": "100%",
+    "x2": "50%",
+    "y2": "15%"
+  }
+}

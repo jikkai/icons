@@ -1,0 +1,11 @@
+diff --git a/dist/dev.js b/dist/dev.js
+--- a/dist/dev.js
++++ b/dist/dev.js
+@@ -147,6 +147,7 @@
+                 '@amamo/doctrine > @base-ui/react/menu',
+                 '@amamo/doctrine > @base-ui/react/select',
+                 '@amamo/doctrine > @base-ui/react/tabs',
++                '@amamo/doctrine > @icons-pack/react-simple-icons',
+                 '@amamo/doctrine > lucide-react',
+                 '@amamo/doctrine > react-dom/client',
+             ],

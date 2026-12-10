@@ -1,0 +1,15 @@
+{
+  "name": "chevron-down",
+  "pascalName": "ChevronDown",
+  "zhName": "下折 · 轻锋垂落",
+  "category": "navigation",
+  "keywords": ["chevron", "down", "dropdown", "select", "expand", "下拉", "展开", "下折"],
+  "intent": "open dropdown menu or expand section",
+  "washGradient": {
+    "type": "linear",
+    "x1": "50%",
+    "y1": "15%",
+    "x2": "50%",
+    "y2": "95%"
+  }
+}

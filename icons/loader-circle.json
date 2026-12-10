@@ -1,0 +1,15 @@
+{
+  "name": "loader-circle",
+  "pascalName": "LoaderCircle",
+  "aliases": ["Loader2"],
+  "zhName": "旋 · 水墨回环",
+  "category": "status",
+  "keywords": ["loader", "loading", "spinner", "progress", "pending", "加载", "等待", "旋转"],
+  "intent": "indicate loading or asynchronous progress",
+  "washGradient": {
+    "type": "radial",
+    "cx": "65%",
+    "cy": "35%",
+    "r": "65%"
+  }
+}

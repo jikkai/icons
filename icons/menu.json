@@ -1,0 +1,15 @@
+{
+  "name": "menu",
+  "pascalName": "Menu",
+  "zhName": "卷 · 三画经纬",
+  "category": "navigation",
+  "keywords": ["menu", "navigation", "hamburger", "drawer", "list", "菜单", "导航", "目录"],
+  "intent": "toggle navigation menu or sidebar",
+  "washGradient": {
+    "type": "linear",
+    "x1": "10%",
+    "y1": "90%",
+    "x2": "90%",
+    "y2": "10%"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "moon",
+  "pascalName": "Moon",
+  "zhName": "阴 · 弦月清辉",
+  "category": "layout",
+  "keywords": ["moon", "dark", "theme", "night", "sleep", "暗黑", "夜间", "弦月", "主题"],
+  "intent": "switch to dark theme or night mode",
+  "washGradient": {
+    "type": "radial",
+    "cx": "34%",
+    "cy": "68%",
+    "r": "70%"
+  }
+}

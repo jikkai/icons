@@ -1,0 +1,16 @@
+{
+  "name": "house",
+  "pascalName": "House",
+  "aliases": ["Home"],
+  "zhName": "舍 · 飞檐庭宇",
+  "category": "navigation",
+  "keywords": ["home", "house", "index", "start", "landing", "首页", "主页", "庭宇"],
+  "intent": "navigate to home or root page",
+  "washGradient": {
+    "type": "linear",
+    "x1": "50%",
+    "y1": "100%",
+    "x2": "50%",
+    "y2": "12%"
+  }
+}

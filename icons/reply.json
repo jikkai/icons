@@ -1,0 +1,15 @@
+{
+  "name": "reply",
+  "pascalName": "Reply",
+  "zhName": "复 · 尺素回函",
+  "category": "communication",
+  "keywords": ["reply", "respond", "comment", "answer", "回复", "回应", "评论"],
+  "intent": "reply to a comment or message",
+  "washGradient": {
+    "type": "linear",
+    "x1": "85%",
+    "y1": "85%",
+    "x2": "15%",
+    "y2": "20%"
+  }
+}

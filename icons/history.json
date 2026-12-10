@@ -1,0 +1,14 @@
+{
+  "name": "history",
+  "pascalName": "History",
+  "zhName": "往 · 溯时回环",
+  "category": "action",
+  "keywords": ["history", "recent", "log", "past", "timeline", "历史", "最近", "记录"],
+  "intent": "view recent searches, history, or past revisions",
+  "washGradient": {
+    "type": "radial",
+    "cx": "64%",
+    "cy": "64%",
+    "r": "70%"
+  }
+}

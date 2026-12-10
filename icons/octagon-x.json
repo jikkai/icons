@@ -1,0 +1,14 @@
+{
+  "name": "octagon-x",
+  "pascalName": "OctagonX",
+  "zhName": "止 · 八角封禁",
+  "category": "status",
+  "keywords": ["error", "stop", "octagon", "fail", "block", "错误", "失败", "禁止"],
+  "intent": "indicate critical error or blocked state",
+  "washGradient": {
+    "type": "radial",
+    "cx": "34%",
+    "cy": "68%",
+    "r": "70%"
+  }
+}

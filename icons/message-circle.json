@@ -1,0 +1,14 @@
+{
+  "name": "message-circle",
+  "pascalName": "MessageCircle",
+  "zhName": "语 · 圆窗清谈",
+  "category": "communication",
+  "keywords": ["comment", "chat", "message", "bubble", "discussion", "评论", "对话", "留言"],
+  "intent": "open comments or join discussion",
+  "washGradient": {
+    "type": "radial",
+    "cx": "34%",
+    "cy": "68%",
+    "r": "72%"
+  }
+}
